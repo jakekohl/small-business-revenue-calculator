@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@primeuix/themes": "^3.1.1",
-    "chart.js": "^4.6.2",
+    "chart.js": "^4.6.3",
     "pinia": "^4.1.0",
     "primeicons": "^8.1.0",
     "primevue": "^5.0.6",
